@@ -4,8 +4,33 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Folio</title>
- <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)">
- </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --folio-cream: #F6F3EC;
+        --folio-paper: #FCFBF7;
+        --folio-ink: #191816;
+        --folio-muted: #67635B;
+        --folio-line: #E3DDD2;
+      }
+      body {
+        background-color: var(--folio-cream);
+        color: var(--folio-ink);
+        font-family: 'Satoshi', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      .font-editorial {
+        font-family: 'Canela', 'Newsreader', 'Instrument Serif', Georgia, serif;
+      }
+      .font-ui {
+        font-family: 'Satoshi', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
